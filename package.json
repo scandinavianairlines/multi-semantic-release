@@ -63,7 +63,7 @@
 		"file-url": "^4.0.0",
 		"husky": "^9.1.7",
 		"oxfmt": "^0.75.0",
-		"oxlint": "^1.90.0",
+		"oxlint": "^1.97.0",
 		"semantic-release": "^25.0.9",
 		"tempy": "^3.0.0",
 		"vitest": "^5.0.5"
