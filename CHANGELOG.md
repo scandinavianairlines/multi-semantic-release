@@ -1,3 +1,10 @@
+## [7.2.3](https://github.com/scandinavianairlines/multi-semantic-release/compare/v7.2.2...v7.2.3) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** patch semver and cross-spawn advisories ([6fea229](https://github.com/scandinavianairlines/multi-semantic-release/commit/6fea229af79614edcd528b3dc81bd8ba5d0fe3c0))
+
 ## [7.2.2](https://github.com/scandinavianairlines/multi-semantic-release/compare/v7.2.1...v7.2.2) (2026-10-30)
 
 
