@@ -7,7 +7,7 @@ group at Scandinavian Airlines. Upstream has not published a release since 7.1.2
 
 On top of upstream `main` this fork adds:
 
-- `semantic-release` as a peer dependency (`>=25`) instead of a bundled `^21`, so the release pipeline runs the version it installs
+- `semantic-release` as a peer dependency (`^25 || ^26`) instead of a bundled `^21`, so the release pipeline runs the version it installs
 - `workspace:` protocol dependencies get substituted with the resolved version when a dependent is released (upstream commit, unreleased)
 - pnpm, oxlint, oxfmt and vitest for the toolchain
 
@@ -21,7 +21,7 @@ and [`execa.sync` hooks](https://github.com/dhoulb/multi-semantic-release/blob/5
 pnpm dlx --package @scandinavianairlines/multi-semantic-release multi-semantic-release
 ```
 
-`semantic-release` is a peer dependency, so the version your pipeline installs is the version that runs.
+`semantic-release` is a peer dependency, so the version your pipeline installs is the version that runs. semantic-release 25 and 26 are supported (26 requires Node.js >= 26.13.0).
 
 For local development:
 
