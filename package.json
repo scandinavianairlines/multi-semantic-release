@@ -36,7 +36,7 @@
 		"build": "echo 'There is no need for build' && exit 0"
 	},
 	"dependencies": {
-		"@semrel-extra/topo": "^1.14.0",
+		"@semrel-extra/topo": "^1.14.2",
 		"blork": "^9.3.0",
 		"cosmiconfig": "^10.0.1",
 		"debug": "^4.3.4",
