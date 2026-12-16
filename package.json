@@ -62,7 +62,7 @@
 		"commitlint": "^21.2.4",
 		"file-url": "^4.0.0",
 		"husky": "^9.1.7",
-		"oxfmt": "^0.75.0",
+		"oxfmt": "^0.82.0",
 		"oxlint": "^1.90.0",
 		"semantic-release": "^25.0.9",
 		"tempy": "^3.0.0",
