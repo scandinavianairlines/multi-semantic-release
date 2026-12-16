@@ -1,3 +1,10 @@
+# [7.3.0](https://github.com/scandinavianairlines/multi-semantic-release/compare/v7.2.3...v7.3.0) (2026-12-16)
+
+
+### Features
+
+* support semantic-release 26 ([f1ab8bc](https://github.com/scandinavianairlines/multi-semantic-release/commit/f1ab8bc83bfedd4d0755c21f8c7ca5846a7ad854))
+
 ## [7.2.3](https://github.com/scandinavianairlines/multi-semantic-release/compare/v7.2.2...v7.2.3) (2026-12-16)
 
 
